@@ -1,0 +1,21 @@
+{
+    "AI_ACTIVATION": {
+        "BaseRouge": false,
+        "BaseVerte": false,
+        "ChaloupeRouge": false,
+        "ChaloupeVerte": false,
+        "BateauRouge": false,
+        "BateauVert": false,
+        "PaquebotRouge": false,
+        "PaquebotVert": false,
+        "EclaireurRouge": false,
+        "EclaireurVert": false,
+        "SousMarinRouge": false,
+        "SousMarinVert": false
+    },
+    "TIME_MAREE": 180,
+    "OIL_PER_SECOND": 1,
+    "PIECE_PER_KILL": 20,
+    "OCTAVES": 4,
+    "SCALE": 32
+}

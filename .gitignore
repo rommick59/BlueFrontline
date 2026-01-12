@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Environnements virtuels ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- PyInstaller ---
+# On ignore les dossiers générés par la compilation
+build/
+dist/
+*.egg-info/
+*.manifest
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.bak
+
+# --- Autres ---
+.DS_Store
+Thumbs.db
+
+# --- Achivements --- 
+blue_frontline/data/achievements.json
+blue_frontline/data/keys.json
+# --- IA Logs ---
+blue_frontline/Class/units/IA/logs_ia_green.json
+blue_frontline/Class/units/IA/logs_ia_red.json
+# --- Exceptions ---
+!BlueFrontline.spec
